@@ -57,7 +57,7 @@ button:hover {
 }
 .chat-bottom-bar {
   padding: 15px;
-  background-color: #292929;
+  background-color: #1b1b1b;
 }
 .chat {
   display: flex;
@@ -74,6 +74,10 @@ button:hover {
 }
 .chat-input {
   flex: 1;
+}
+.chat-input:focus {
+  outline:none;
+  border: #4a4a4a 1px solid;
 }
 .chat-send-button,
 .chat-input {
