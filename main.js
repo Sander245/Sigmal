@@ -15,23 +15,21 @@ function spawnbuttons() {
     el.addEventListener("click", (e) => {
       changetab(toclassname(x));
       console.log(toclassname(x));
-      //changetabfunction?
     });
     sidebar.append(el);
   });
 }
 function changetab(tab) {
-currenttab = tab;
-const lowercase = sidebarbuttons.map(x => toclassname(x));
-for (const x of lowercase) {
-if (x === tab){
-  document.querySelector(`.${x}`).style.display = "flex";
-} else {
-  document.querySelector(`.${x}`).style.display = "none";
+  currenttab = tab;
+  const lowercase = sidebarbuttons.map((x) => toclassname(x));
+  for (const x of lowercase) {
+    if (x === tab) {
+      document.querySelector(`.${x}`).style.display = "flex";
+    } else {
+      document.querySelector(`.${x}`).style.display = "none";
+    }
+  }
 }
-
-}
-};
 function toclassname(name) {
   return name.toLowerCase().replaceAll(" ", "-");
 }
@@ -41,5 +39,5 @@ form.addEventListener("submit", (e) => {
   chatinput.value = "";
 });
 
-//TODO: WORK ON MAKING SIDEBAR BUTTONS SPAWNED WITH CODE AND OPENING CHAT
+//-----startup-----
 spawnbuttons();

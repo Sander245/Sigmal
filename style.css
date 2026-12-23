@@ -75,7 +75,7 @@ button:hover {
   flex: 1;
 }
 .chat-input:focus {
-  outline:none;
+  outline: none;
   border: #4a4a4a 1px solid;
 }
 .chat-send-button,
