@@ -13,12 +13,27 @@ function spawnbuttons() {
     const el = document.createElement("button");
     el.innerText = x;
     el.addEventListener("click", (e) => {
-      currenttab = x.toLowerCase();
-      console.log(x.toLowerCase());
+      changetab(toclassname(x));
+      console.log(toclassname(x));
       //changetabfunction?
     });
     sidebar.append(el);
   });
+}
+function changetab(tab) {
+currenttab = tab;
+const lowercase = sidebarbuttons.map(x => toclassname(x));
+for (const x of lowercase) {
+if (x === tab){
+  document.querySelector(`.${x}`).style.display = "flex";
+} else {
+  document.querySelector(`.${x}`).style.display = "none";
+}
+
+}
+};
+function toclassname(name) {
+  return name.toLowerCase().replaceAll(" ", "-");
 }
 //-----listeners-----
 form.addEventListener("submit", (e) => {

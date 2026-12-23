@@ -60,7 +60,6 @@ button:hover {
   background-color: #1b1b1b;
 }
 .chat {
-  display: flex;
   flex: 1;
   flex-direction: column;
 }
