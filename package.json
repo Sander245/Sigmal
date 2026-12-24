@@ -1,0 +1,27 @@
+{
+  "name": "sigmal",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.30.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.30.1",
+  "type": "module",
+  "devDependencies": {
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "matrix-js-sdk": "^45.4.0"
+  }
+}

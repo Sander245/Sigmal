@@ -1,3 +1,5 @@
+//-----imports-----
+import { createClient } from "matrix-js-sdk";
 //-----consts-----
 const form = document.querySelector(".chat-form");
 const chatinput = document.querySelector(".chat-input");
